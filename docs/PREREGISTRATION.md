@@ -7,7 +7,8 @@ outline was extracted. Changes after this date go in the deviation log at the en
 this copy before it was published: the header's notes on who the work is for, the names of the author's unrelated
 projects in §7, two administrative items in §8, and all of §9. Every question, gate, experiment, interpretation
 rule and deviation-log entry is unchanged, apart from the wording of three cross-references to the removed text
-(in §7, D2 and D10).
+(in §7, D2 and D10). Separately, the deviation log's opening paragraph was corrected on 2026-12-08: it had said
+every entry predated all data, which is true only of D1–D12.
 
 **Standalone by construction.** Its own directory, package (`envelope`), cluster venv and data. It uses no paid API
 and no LLM judge. See §7.
