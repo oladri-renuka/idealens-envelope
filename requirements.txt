@@ -1,0 +1,15 @@
+# Zaratan venv for this project only (preregistration §6, §7). One venv serves both stages:
+#   extraction: vLLM serves Qwen/Qwen3.8-27B-FP8 (architecture Qwen3_5ForConditionalGeneration, registered in vLLM 0.21.0)
+#   scoring:    idealens's vLLM backend loads IdeaLens / ProseLens (NemotronHForCausalLM, registered in vLLM 0.21.0)
+# Pins follow the released package, not the paper's research environment (which used vllm 0.17.1).
+idealens[vllm,openai]==0.1.7
+vllm==0.21.0            # idealens[vllm] pins vllm==0.21.*; 0.21.0 is the only 0.21 release (2026-05-15)
+torch==2.11.0           # vllm 0.21.0's own pin
+transformers==5.15.0    # idealens needs >=5.15; 5.15.0 is the authors' lock (paper/code/env) and ships qwen3_5
+xgrammar==0.2.1         # idealens[vllm] pin
+openai==2.8.1           # the authors' lock
+huggingface_hub==1.27.0 # the authors' lock
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.15.2
+pytest==8.4.2

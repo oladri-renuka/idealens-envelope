@@ -1,0 +1,13 @@
+# third-party code and data: fetched at pinned revisions, never committed (licences: CC BY-NC-SA, AAE's own)
+upstream/
+data/
+runs/
+*.log
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.DS_Store
+
+# private notes, never published
+private/
