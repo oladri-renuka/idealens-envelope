@@ -168,8 +168,10 @@ Personal planning notes; no scientific content.
 
 ## Deviation log
 
-Entries are dated. Every entry below was written before any model was downloaded, any document was perturbed or any
-outline was extracted. Evidence for each is in `docs/GATES.md`.
+Entries are dated. D1–D12 were written before any model was downloaded, any document was perturbed or any outline
+was extracted; their evidence is in `docs/GATES.md`. Each later entry states what it was written before (or, for D23,
+after). The dates are the author's own record: this repository's history begins on 2026-12-08, after the data, so it
+does not independently prove them.
 
 **D1 (2026-11-30). Facts table, "Clean (unattacked) GEDE number: not stated" is wrong.** The DIPPER rows of GEDE
 paraphrase the `task` arm (verified through `answers.rewrite_of` in GEDE's database: all 1,783 originals are `task`
